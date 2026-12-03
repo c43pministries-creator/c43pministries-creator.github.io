@@ -47,6 +47,10 @@
         .support a { color: var(--warm-sand); font-weight: bold; text-decoration: none; }
         .support a:hover { text-decoration: underline; }
         footer { text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid var(--soft-clay); color: var(--text-muted); font-size: 0.9em; }
+        
+        /* Commercial Section Style */
+        .commercial-box { background-color: #111; border: 2px solid var(--warm-sand); padding: 30px; border-radius: 8px; margin-top: 40px; text-align: center; }
+        .commercial-box h2 { border: none; margin-top: 0; }
     </style>
 </head>
 <body>
@@ -58,40 +62,60 @@
         <div class="motto">Kindness first. Respect always. Faith never forced.</div>
     </header>
 
-    <p>The Peace Place creates sanctuary—in your pocket, in your neighborhood, and in your heart. <strong>Right now, we are building the digital tools</strong> that protect you without ever seeing your data. <strong>In the future, we are designing the physical spaces</strong> where anyone without a home, or anyone healing from abuse, can get free coffee and a moment of calm. Faith inspires everything we do. But kindness is the only requirement to belong here.</p>
+    <p>The Peace Place creates sanctuary—in your pocket, in your neighborhood, and in your heart. <strong>Right now, we are building the digital tools</strong> that protect you without ever seeing your data. Faith inspires everything we do. But kindness is the only requirement to belong here.</p>
+
+    <h2>The Sanctuary (Non-Profit)</h2>
+    <p>These tools belong to C43P Ministries. They are free, private, and built to protect the community.</p>
 
     <div class="well-btn-container">
         <a href="peacemaker.html" class="well-btn" style="background-color: #D4AF37; color: #000000;">Support The Peacemaker Campaign</a>
     </div>
 
-    <div class="well-btn-container">
-        <a href="well.html" class="well-btn">Enter The Well of Peace</a>
-    </div>
-
-        <div class="well-btn-container">
-        <a href="keyboard.html" class="well-btn" style="background-color: transparent; border: 2px solid var(--warm-sand); color: var(--warm-sand);">C² = P Keyboard</a>
-    </div>
-
-    <div class="well-btn-container">
-        <a href="talk.html" class="well-btn">Talk to The Peacemaker</a>
-    </div>
-
     <h2>The Core: The Peacemaker</h2>
     <p><span class="highlight">The Peacemaker (In Active Development)</span></p>
-    <p>The Peacemaker is not just a chatbot. It is a companion, a business partner, and a teacher for people who do not learn by traditional methods. It is a personal organizer. It remembers what you teach it. It helps you build your own apps. It even includes <strong>Password Peace</strong>, a stateless password generator with no storage and no tracking.</p>
-    <p>And it is the observer of this ecosystem. The Peacemaker’s built-in <strong>Peace Shield</strong> protects the community, prevents scams, and ensures that dignity is the default.</p>
-    <p><em>Beta access coming soon.</em></p>
+    <p>The Peacemaker is not just a chatbot. It is a companion, a business partner, and a teacher for people who do not learn by traditional methods. It remembers what you teach it. It helps you build your own apps. It even includes <strong>Password Peace</strong>, a stateless password generator with no storage and no tracking.</p>
+    
+    <!-- THE NEW DEMO SECTION -->
+    <div class="form-container" style="margin-top: 20px; background-color: #111; border: 1px solid var(--warm-sand);">
+        <h3 style="color: var(--warm-sand); margin-top: 0;">Experience The Peacemaker (Live Demo)</h3>
+        <p style="font-size: 0.95em;">The Peacemaker is a local-first AI companion. It does not run on a corporate cloud. It does not harvest your data. It runs entirely on the hardware it is installed on.</p>
+        <p style="font-size: 0.95em;">Because of this architecture, the public demo is currently <strong>offline</strong>. The server hosting this AI is a physical laptop, and it only turns on when the architect is actively building or hosting a scheduled demo.</p>
+        <p style="font-size: 0.95em; margin-bottom: 20px;">Want to see it in action? Request a private 15-minute live demo below.</p>
+        
+        <form action="https://formspree.io/f/mppdvgyq" method="POST">
+            <div class="form-group">
+                <input type="text" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Your Email Address" required>
+            </div>
+            <div class="form-group">
+                <input type="text" name="reason" placeholder="Why do you want to see the demo? (Optional)">
+            </div>
+            <button type="submit">Request Live Demo</button>
+        </form>
+    </div>
 
     <h2>More Sanctuary Coming</h2>
     <ul class="feature-list">
-        <li><strong>🛡️ Peace Shield</strong> – The on-device scam and threat detection engine running inside The Peacemaker. It protects you without reading your private journals.</li>
-        <li><strong>🎥 Missing Peace Intended</strong> – AI video generator with built-in deepfake prevention. Invite-only during early development.</li>
-        <li><strong>💞 Chosen Peace</strong> – Faith-friendly dating. Zero tolerance for scams or harassment.</li>
-        <li><strong>☕ Perkin' Peace Coffee App</strong> – Loyalty program and free drink tracker for the café.</li>
-        <li><strong>🎟️ Tickets & Towns</strong> – Discover local events that build real community.</li>
+        <li><strong>🛡️ Peace Shield</strong> – The on-device scam and threat detection engine running inside The Peacemaker.</li>
         <li><strong>🏠 Shield Home</strong> – Smart home protection for survivors of abuse.</li>
-        <li><strong>🐦 JailBird's App</strong> – Order ahead, see the specials, and support the mission.</li>
+        <li><strong>💞 Chosen Peace</strong> – Faith-friendly dating. Zero tolerance for scams or harassment.</li>
     </ul>
+
+    <!-- THE COMMERCIAL SECTION -->
+    <div class="commercial-box">
+        <h2>Contradiction Labs (For-Profit)</h2>
+        <p style="color: var(--text-muted);">The commercial engine that funds the mission.</p>
+        <p>Contradiction Labs builds secure, local-first software for the modern builder. Proceeds from these tools directly fund C43P Ministries.</p>
+        
+        <div class="well-btn-container">
+            <a href="well.html" class="well-btn" style="background-color: transparent; border: 2px solid var(--warm-sand); color: var(--warm-sand);">Enter The Well of Peace</a>
+        </div>
+        <div class="well-btn-container">
+            <a href="keyboard.html" class="well-btn" style="background-color: transparent; border: 2px solid var(--warm-sand); color: var(--warm-sand);">C² = P Keyboard</a>
+        </div>
+    </div>
 
     <h2>The Future Vision: Places Where Dignity Is the Default</h2>
     <p style="font-size: 0.95em; color: var(--text-muted); margin-bottom: 20px;">
@@ -102,10 +126,10 @@
     </p>
     
     <ul class="place-list">
-        <li><strong>Perkin' Peace Coffee</strong> – Free coffee and snacks for anyone without a home and for survivors of abuse. Employees earn a thriving wage—many hired directly from shelters. <em>Target: Phase 3 (2-4 Year Roadmap).</em></li>
-        <li><strong>JailBird's Restaurant</strong> – Jail-inspired cuisine served with dignity. Every meal helps fund the shelters. <em>Target: Phase 3 (2-4 Year Roadmap).</em></li>
-        <li><strong>Eagle's Nest Shelter</strong> – Safe housing for individuals and families experiencing homelessness. <em>Target: Phase 3 (2-4 Year Roadmap).</em></li>
-        <li><strong>Refuge Wing</strong> – A separate, secure shelter wing for survivors of mental or physical abuse. <em>Target: Phase 3 (2-4 Year Roadmap).</em></li>
+        <li><strong>Perkin' Peace Coffee</strong> – Free coffee and snacks for anyone without a home and for survivors of abuse. <em>Target: Phase 3.</em></li>
+        <li><strong>JailBird's Restaurant</strong> – Jail-inspired cuisine served with dignity. <em>Target: Phase 3.</em></li>
+        <li><strong>Eagle's Nest Shelter</strong> – Safe housing for individuals and families experiencing homelessness. <em>Target: Phase 3.</em></li>
+        <li><strong>Refuge Wing</strong> – A separate, secure shelter wing for survivors of mental or physical abuse. <em>Target: Phase 3.</em></li>
     </ul>
 
     <h2>Request an Invitation</h2>
@@ -139,12 +163,12 @@
 
     <div class="support">
         <h2>Help Us Open Our Doors</h2>
-        <p>The Peace Place is being built by one person with a big vision and a small budget. Every app, every coffee cup, every shelter bed is coming—just not all at once. If you'd like to help us open our doors faster, we'd be honored.</p>
+        <p>The Peace Place is being built by one person with a big vision and a small budget. If you'd like to help us open our doors faster, we'd be honored.</p>
         <p>To support the mission, please reach out directly at <a href="mailto:c43pministries@gmail.com">c43pministries@gmail.com</a>.</p>
     </div>
 
     <footer>
-        <p>© 2026 The Peace Place</p>
+        <p>© 2026 The Peace Place / Contradiction Labs</p>
         <p>Kindness first. Respect always. Faith never forced.</p>
     </footer>
 </div>
